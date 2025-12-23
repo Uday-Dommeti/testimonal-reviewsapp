@@ -1,0 +1,48 @@
+.parent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+    /* border: 1px solid; */
+}
+.reviewcomp{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    width: 700px;
+}
+.navbtn{
+    height: 30px;
+    border: 0;
+    background-color: white;
+    font-size: 30px;
+}
+.navbtn:hover{
+    color: rgb(20, 141, 141);
+    /* transform: translate(); */
+}
+.reviewcard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 450px;
+    box-shadow: 1px 1px 3px 3px rgb(211, 215, 220);
+    border-radius: 5px;
+    margin: 10px;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+
+.imgdiv{
+    height: 150px;
+    display: flex;
+    align-items: center;
+}
+.reviewcard img{
+    width: 100px;
+    border-radius: 100px;
+}
+.reviewcard p{
+    height: 50px;
+}
